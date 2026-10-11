@@ -321,7 +321,7 @@ filters:{all:'All',portrait:'Portrait',editorial:'Editorial',lifestyle:'Lifestyl
 workA:'Selected',workB:'work.',yourProject:'Your brand here',viewAll:'View all work',
 systemsTitle:'Systems that get you found and booked',popular:'Most popular',book:'Start',investment:'Investment',
 pk:[
-['Personal','Editorial session for creators, models & individuals. Cinematic direction and a visual identity that stands out.',['1 editorial session','Pose direction included','Edited photos + BTS reel','Online gallery in 48h'],'$350','starting from'],
+['SEO + AI Positioning','We get your business found first on Google and in AI assistants like ChatGPT and Gemini, and turn that visibility into booked clients — local SEO, technical SEO and content, measured every month.',['Google Business Profile optimization','On-page & technical SEO','AI positioning (ChatGPT, Gemini)','Monthly rankings & traffic report'],'$750','/ month'],
 ['Content Engine','Done-for-you monthly content for brands and local businesses — a full month of photos, Reels and a posting calendar, produced in 2 sessions and delivered ready to publish.',['2 sessions per month','Full month of content (photos + reels)','Posting calendar included','Ready-to-post delivery'],'$1,500','/ month'],
 ['Luxury Content System','For real estate, hospitality and beauty. Shoots + Reels + creative direction + monthly distribution, built to drive listings, bookings and sales.',['Monthly shoot days (photo + video)','Vertical Reels + hero content','Creative & art direction','Distribution & posting strategy'],'$3,000+','/ month'],
 ['Website + AI System','Conversion website + automations + booking system + a complete virtual assistant (Mariela) that answers, qualifies and books for you.',['Conversion website','Automations & online booking','Mariela AI assistant','Setup + monthly plan'],'$2,500+','+ $249/mo']],
@@ -341,7 +341,7 @@ filters:{all:'Todo',portrait:'Retrato',editorial:'Editorial',lifestyle:'Lifestyl
 workA:'Trabajo',workB:'selecto.',yourProject:'Tu marca aquí',viewAll:'Ver todo el trabajo',
 systemsTitle:'Sistemas que te hacen aparecer y reservar',popular:'Más popular',book:'Empezar',investment:'Inversión',
 pk:[
-['Personal','Sesión editorial para creadores, modelos y particulares. Dirección cinematográfica y una identidad visual que destaca.',['1 sesión editorial','Dirección de poses incluida','Fotos editadas + reel BTS','Galería online en 48h'],'$350','desde'],
+['SEO + Posicionamiento IA','Hacemos que tu negocio aparezca primero en Google y en asistentes de IA como ChatGPT y Gemini, y convertimos esa visibilidad en clientes — SEO local, técnico y de contenido, medido cada mes.',['Optimización de Google Business Profile','SEO on-page y técnico','Posicionamiento IA (ChatGPT, Gemini)','Informe mensual de posiciones y tráfico'],'$750','/ mes'],
 ['Content Engine','Contenido mensual hecho por nosotros para marcas y negocios locales: un mes completo de fotos, Reels y calendario de publicación, producido en 2 sesiones y entregado listo para publicar.',['2 sesiones al mes','Un mes de contenido (fotos + reels)','Calendario de publicación incluido','Entrega lista para publicar'],'$1,500','/ mes'],
 ['Luxury Content System','Para real estate, hospitality y beauty. Sesiones + Reels + dirección creativa + distribución mensual, pensado para generar listings, reservas y ventas.',['Días de rodaje mensuales (foto + video)','Reels verticales + contenido hero','Dirección creativa y de arte','Estrategia de distribución y publicación'],'$3,000+','/ mes'],
 ['Website + AI System','Web de conversión + automatizaciones + sistema de reservas + una asistente virtual completa (Mariela) que responde, califica y agenda por ti.',['Web de conversión','Automatizaciones y reservas online','Asistente IA Mariela','Setup + plan mensual'],'$2,500+','+ $249/mes']],
@@ -354,7 +354,7 @@ faqs:[['¿Cuánto cuesta una sesión de fotos?','Las sesiones personales empieza
 };
 
 class Component extends DCLogic {
-  state = { lang: (()=>{try{return localStorage.getItem('t303-lang')}catch(e){return null}})(), filter: 'all', open: 0, sys: 1 };
+  state = { lang: (()=>{try{return localStorage.getItem('t303-lang')}catch(e){return null}})(), filter: 'all', open: 0, sys: 0 };
   setLang = l => { try{localStorage.setItem('t303-lang',l)}catch(e){} this.setState({lang:l}); };
   renderVals() {
     const lang = this.state.lang ?? this.props.lang ?? 'en';
