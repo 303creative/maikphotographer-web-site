@@ -25,4 +25,8 @@ Allow: /
 Disallow: /api/
 Disallow: /assets/videos/
 
+# Catálogo mayorista privado — no indexar
+Disallow: /mayorista-structure-x7k2.html
+Disallow: /tienda/
+
 Sitemap: https://www.the303creative.com/sitemap.xml
