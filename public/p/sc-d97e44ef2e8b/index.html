@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<base href="/p/sc-d97e44ef2e8b/">
+<meta name="robots" content="noindex, nofollow">
+
+<title>Structure Club 2027, versión privada</title>
+<meta name="claude:search" content="Presentación privada de Structure Club en 22 pantallas.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="estilo.css">
+<noscript><style>
+html,body{height:auto!important;overflow:visible!important}#deck{position:static!important}
+#barra,#escena,#fondos,#carga,#menu,.botones,.grupo,.ctl,.saldos,.tarjetas,.plano,.empate,.tiras3,.cerrar,.movil,.reservas,#leyenda,#faltan,#rotulos,#estado,.campo,#exportar,.firma,#barrasP,#fraseP{display:none!important}
+.slide,.slide.oscuro{position:relative!important;inset:auto!important;visibility:visible!important;opacity:1!important;height:auto!important;display:flex!important;flex-direction:column;justify-content:flex-start;gap:16px;padding:30px 22px!important;overflow:visible!important;background:#141414;color:#fff;font:400 16px/1.5 Inter,system-ui,sans-serif}
+.slide.oscuro{background:#ece7de;color:#111}#coleccion{background:#8a1a1c}
+.slide *{opacity:1!important;translate:none!important}
+.izq,.izq.ancho,.prenda .izq,.abajo,.arriba,.tira,.tira li,.linea,.pie,.lema,.partida .mitad,.hoja,.panel{position:static!important;width:auto!important;max-width:none!important;height:auto!important;transform:none!important;padding:0!important;color:inherit!important;background:none!important;box-shadow:none!important}
+.hoja,.det{display:block!important;margin-top:18px}.mitad.a .hoja{color:#fff}
+h1{font-size:44px!important}h2{font-size:36px!important}h3{font-size:17px!important}.linea,.tira{display:grid!important;grid-template-columns:1fr!important;gap:16px!important}
+.nota,.datos,.linea p{font-size:14px!important}.precio{font-size:52px!important}.linea b,.tira b,.lema b{font-size:26px!important}.fija{display:block!important}.ac button{all:unset;font-weight:700}
+.fijas{display:flex;gap:8px}.fijas img{flex:1;width:50%;max-width:100%;height:auto;object-fit:contain}.aviso{background:#fff;color:#111;padding:14px 22px;font:500 15px/1.45 system-ui,sans-serif;margin:0}
+.rec{display:none!important}.tira{display:grid!important;grid-template-columns:1fr 1fr!important;grid-template-rows:auto!important;gap:16px!important;flex:none!important}.tira a{display:block!important}.panel{padding:0 22px 30px!important}</style></noscript>
+</head>
+<body>
+<div id="fondos" aria-hidden="true"></div>
+<canvas id="escena" aria-hidden="true"></canvas>
+
+<noscript><p class="aviso">Versión sin animación. Para girar las prendas en 3D, abre este archivo con el navegador (Chrome, Edge o Safari).</p></noscript>
+
+<main id="deck">
+
+<section class="slide" id="portada" data-titulo="Portada" data-bg="#0a0a0a" data-video="img/silla.mp4" data-foto="img/silla.jpg" data-concepto>
+  <div class="abajo"><h1>La barbería que<br>se lleva puesta</h1><p>Propuesta privada para Bri y Alex. 28 de diciembre de 2026.</p></div>
+</section>
+
+<section class="slide" id="origen" data-titulo="El origen" data-bg="#0a0a0a" data-video="img/cliente.mp4" data-foto="img/cliente.jpg" data-concepto>
+  <div class="izq medio"><h2>Nace en la silla de un barbero de Brickell</h2>
+    <p class="gr">La forma, el peso y la caída guían cada corte. También guían nuestra primera colección.</p></div>
+</section>
+
+<section class="slide" id="proximo" data-titulo="El próximo espacio" data-bg="#141414" data-foto="img/local.jpg" data-capa="detalle" data-concepto>
+  <div class="izq medio"><h2>El próximo espacio de Structure</h2>
+    <p class="gr">La aspiración de 2027 es reunir barbería y tienda en un mismo local.</p>
+    <p>Ese local tendrá su propio presupuesto. No forma parte de esta propuesta.</p></div>
+</section>
+
+<section class="slide" id="oficio" data-titulo="El estilo del barbero" data-bg="#0d0d0d" data-concepto>
+  <div class="izq medio"><h2>El estilo de los barberos de Miami</h2>
+    <p class="gr">El barbero trabaja con la prenda puesta y sale del turno con ella.</p>
+    <p>Por eso puede recomendarla: el cliente la ve en movimiento durante todo el corte, y el barbero sabe cómo se lleva fuera del estudio.</p></div>
+  <div class="tiras3"><figure><img src="img/corte.jpg" alt="Manos de un barbero cortando a tijera"><figcaption>Las manos</figcaption></figure><figure><img src="img/espejo.jpg" alt="Prueba de una prenda ante el espejo"><figcaption>El espejo</figcaption></figure><figure><img src="img/striped.jpg" alt="Hombre con el Club Striped al salir"><figcaption>La salida</figcaption></figure></div>
+</section>
+
+<section class="slide prenda" id="nace" data-titulo="Así nace Structure Club" data-bg="#161514">
+  <div class="izq medio"><h2>Así nace Structure Club</h2>
+    <p class="gr" id="fraseNace">El cliente ve el frente en el espejo.</p><div class="botones"><button type="button" id="girarNace" class="fuerte">Descubrir la espalda</button></div>
+    <p class="fija">La calle descubre la espalda.</p></div>
+  <img class="plano" loading="lazy" src="img/henley_b.webp" alt="Espalda del Club Piping Henley">
+</section>
+
+<section class="slide foto-llena" id="coleccion" data-titulo="Colección" data-bg="#8a1a1c" data-foto="img/cuatro.jpg" data-capa="llena" data-concepto>
+  <h2 class="arriba">Cuatro modelos para empezar</h2>
+  <ol class="tira"><li style="--x:19.5%"><a href="#boxy"><span class="lg">Boxy Soccer Jersey</span><span class="co" aria-hidden="true">Boxy</span><b>$59</b></a></li><li style="--x:41%"><a href="#striped"><span class="lg">Club Striped L/S Jersey</span><span class="co" aria-hidden="true">Striped</span><b>$62</b></a></li><li style="--x:59.5%"><a href="#henley"><span class="lg">Club Piping Henley</span><span class="co" aria-hidden="true">Henley</span><b>$65</b></a></li><li style="--x:80.5%"><a href="#denim"><span class="lg">Vintage Quarter&#8209;Zip Denim</span><span class="co" aria-hidden="true">Denim</span><b>$89</b></a></li></ol>
+</section>
+
+<section class="slide prenda con-ficha" id="boxy" data-titulo="Boxy Soccer Jersey" data-bg="#1d2c5a" data-alt="img/cliente.jpg" data-abre="espalda">
+  <div class="izq medio"><h2>Boxy Soccer Jersey</h2><b class="precio">$59</b>
+    <p>Corte amplio y tres querubines con herramientas de barbería en la espalda.</p><div class="botones"></div></div>
+  <div class="ficha" aria-hidden="true"><b class="precio">$59</b><p>11 prendas en el lote de 36 y 18 en el de 60</p></div>
+  <img class="plano" loading="lazy" src="img/boxy_b.webp" alt="Boxy Soccer Jersey">
+  <aside class="hoja" id="h-boxy" aria-label="Pedido por lote" hidden><button type="button" class="cerrar">Cerrar</button><h3 class="th">Pedido por lote</h3><table class="datos "><thead><tr><th></th><th>36</th><th>60</th></tr></thead><tbody><tr><td>Unidades</td><td>11</td><td>18</td></tr><tr><td>Talla M</td><td>Según reservas</td><td>7</td></tr><tr><td>Talla L</td><td>Según reservas</td><td>7</td></tr><tr><td>Talla XL</td><td>Según reservas</td><td>4</td></tr></tbody></table><p class="nota">Las tallas del lote de 60 son un borrador sujeto a reservas. Las del lote de 36 se definen con los pedidos reales.</p></aside>
+</section>
+
+<section class="slide prenda con-ficha oscuro" id="striped" data-titulo="Club Striped L/S Jersey" data-bg="#cbc3b5" data-alt="img/striped.jpg" data-abre="frente">
+  <div class="izq medio"><h2>Club Striped<br>L/S Jersey</h2><b class="precio">$62</b>
+    <p>Manga larga con cuello en V y rayas tonales. La firma va en la espalda.</p><div class="botones"></div></div>
+  <div class="ficha" aria-hidden="true"><b class="precio">$62</b><p>11 prendas en el lote de 36 y 18 en el de 60</p></div>
+  <img class="plano" loading="lazy" src="img/striped_f.webp" alt="Club Striped L/S Jersey">
+  <aside class="hoja" id="h-striped" aria-label="Pedido por lote" hidden><button type="button" class="cerrar">Cerrar</button><h3 class="th">Pedido por lote</h3><table class="datos "><thead><tr><th></th><th>36</th><th>60</th></tr></thead><tbody><tr><td>Unidades</td><td>11</td><td>18</td></tr><tr><td>Talla M</td><td>Según reservas</td><td>7</td></tr><tr><td>Talla L</td><td>Según reservas</td><td>7</td></tr><tr><td>Talla XL</td><td>Según reservas</td><td>4</td></tr></tbody></table><p class="nota">Las tallas del lote de 60 son un borrador sujeto a reservas. Las del lote de 36 se definen con los pedidos reales.</p></aside>
+</section>
+
+<section class="slide prenda con-ficha" id="henley" data-titulo="Club Piping Henley" data-bg="#141414" data-alt="img/espejo.jpg" data-abre="espalda">
+  <div class="izq medio"><h2>Club Piping Henley</h2><b class="precio">$65</b>
+    <p>El ribete y los botones por delante. Las columnas, en la espalda.</p><div class="botones"></div></div>
+  <div class="ficha" aria-hidden="true"><b class="precio">$65</b><p>9 prendas en el lote de 36 y 15 en el de 60</p></div>
+  <img class="plano" loading="lazy" src="img/henley_b.webp" alt="Club Piping Henley">
+  <aside class="hoja" id="h-henley" aria-label="Pedido por lote" hidden><button type="button" class="cerrar">Cerrar</button><h3 class="th">Pedido por lote</h3><table class="datos "><thead><tr><th></th><th>36</th><th>60</th></tr></thead><tbody><tr><td>Unidades</td><td>9</td><td>15</td></tr><tr><td>Talla M</td><td>Según reservas</td><td>6</td></tr><tr><td>Talla L</td><td>Según reservas</td><td>6</td></tr><tr><td>Talla XL</td><td>Según reservas</td><td>3</td></tr></tbody></table><p class="nota">Las tallas del lote de 60 son un borrador sujeto a reservas. Las del lote de 36 se definen con los pedidos reales.</p></aside>
+</section>
+
+<section class="slide prenda con-ficha" id="denim" data-titulo="Vintage Quarter-Zip Denim" data-bg="#b01f22" data-alt="img/calle.jpg" data-abre="espalda">
+  <div class="izq medio"><h2>Vintage<br><span class="nb">Quarter&#8209;Zip Denim</span></h2><b class="precio">$89</b>
+    <p>Denim negro lavado, media cremallera y dos bolsillos en el pecho.</p><div class="botones"></div></div>
+  <div class="ficha" aria-hidden="true"><b class="precio">$89</b><p>5 prendas en el lote de 36 y 9 en el de 60</p></div>
+  <img class="plano" loading="lazy" src="img/denim_b.webp" alt="Vintage Quarter-Zip Denim">
+  <aside class="hoja" id="h-denim" aria-label="Pedido por lote" hidden><button type="button" class="cerrar">Cerrar</button><h3 class="th">Pedido por lote</h3><table class="datos "><thead><tr><th></th><th>36</th><th>60</th></tr></thead><tbody><tr><td>Unidades</td><td>5</td><td>9</td></tr><tr><td>Talla M</td><td>Según reservas</td><td>4</td></tr><tr><td>Talla L</td><td>Según reservas</td><td>3</td></tr><tr><td>Talla XL</td><td>Según reservas</td><td>2</td></tr></tbody></table><p class="nota">Las tallas del lote de 60 son un borrador sujeto a reservas. Las del lote de 36 se definen con los pedidos reales.</p></aside>
+</section>
+
+<section class="slide oscuro" id="precio" data-titulo="Dónde encaja el precio" data-bg="#e6e0d5">
+  <div class="izq medio ancho"><h2>¿Dónde encaja nuestro precio?</h2>
+    <div class="grupo" id="modelos" role="group" aria-label="Modelo"><button type="button" data-m="boxy">Boxy</button><button type="button" data-m="striped">Striped</button><button type="button" data-m="henley">Henley</button><button type="button" data-m="denim">Denim</button></div>
+    <div id="barrasP" aria-live="polite"></div>
+    <p id="fraseP"></p>
+    <div class="botones"><button type="button" data-hoja="h-ref">Ver referencias</button></div>
+    <div class="fija"><table class="datos "><thead><tr><th>Structure Club</th><th>Referencias, precio de lista</th></tr></thead><tbody><tr><td>Boxy, $59</td><td>Zara $59.90 · Stüssy $90</td></tr><tr><td>Striped, $62</td><td>H&amp;M $39.99 · Blind Barber $45</td></tr><tr><td>Henley, $65</td><td>CUTS $58</td></tr><tr><td>Denim, $89</td><td>Levi’s $64.50 · Carhartt WIP $138</td></tr></tbody></table></div></div>
+  <aside class="hoja" id="h-ref" aria-label="Referencias de precio" hidden><button type="button" class="cerrar">Cerrar</button><h3 class="th">Referencias de precio</h3><p class="nota">Precios publicados en EE. UU. y consultados el 28 de diciembre de 2026. Pueden cambiar. Cortes, materiales y marcas son distintos, y las fichas no muestran ventas ni demanda local.</p>
+    <ul class="refs">
+    <li><b>Zara</b>Retro Soccer Jacquard Contrast Polo, ref. 4087/307<span>Lista $59.90</span><span>Oferta $41.93</span><a href="https://www.zara.com/us/en/retro-soccer-contrast-jacquard-polo-p04087307.html" target="_blank" rel="noopener">Ver ficha</a></li>
+    <li><b>Stüssy</b>S Mesh Jersey, Black<span>Lista $90.00</span><a href="https://www.stussy.com/products/1140401-s-mesh-jersey-black" target="_blank" rel="noopener">Ver ficha</a></li>
+    <li><b>H&amp;M</b>Loose-Fit Soccer Shirt, New York League<span>Lista $39.99</span><a href="https://www2.hm.com/en_us/productpage.1330390003.html" target="_blank" rel="noopener">Ver ficha</a></li>
+    <li><b>Blind Barber</b>Trust Your Barber, manga larga<span>Lista $45.00</span><a href="https://blindbarber.com/products/trust-your-barber-ls" target="_blank" rel="noopener">Ver ficha</a></li>
+    <li><b>CUTS</b>AO Henley Curve-Hem, manga corta<span>Lista $58.00</span><span>Oferta $38.00</span><a href="https://www.cutsclothing.com/products/white-henley-curve-hem?variant=33323998937176" target="_blank" rel="noopener">Ver ficha</a></li>
+    <li><b>Levi’s</b>Short-Sleeve Worker Shirt, Medium Wash<span>Lista $64.50</span><span>Oferta $40.98</span><a href="https://www.levi.com/US/en_US/clothing/men/shirts/short-sleeve-worker-shirt/p/003O10004" target="_blank" rel="noopener">Ver ficha</a></li>
+    <li><b>Carhartt WIP</b>L/S Lucas Shirt, Blue bleached<span>Lista $138.00</span><a href="https://us.carhartt-wip.com/en-us/products/l-s-lucas-shirt-blue-bleached-1085" target="_blank" rel="noopener">Ver ficha</a></li></ul></aside>
+</section>
+
+<section class="slide prenda oscuro" id="barrel" data-titulo="La siguiente pieza" data-bg="#e6e0d5" data-alt="img/pantalones.jpg" data-abre="3d">
+  <div class="izq medio"><h2>La siguiente pieza</h2><b class="precio">$79</b>
+    <p>Structure Barrel Pant, en negro y café. Precio propuesto. Los dos colores están pendientes de muestra y quedan fuera del pedido y del simulador.</p><div class="botones"></div></div>
+  <img class="plano" loading="lazy" src="img/pantcafe_f.webp" alt="La siguiente pieza">
+</section>
+
+<section class="slide" id="empaque" data-titulo="Al abrir la bolsa" data-bg="#a81e22">
+  <div class="izq medio"><h2>La experiencia al abrir la bolsa</h2>
+    <p class="gr">Bolsa negra con la firma, etiqueta colgante y tarjeta de bienvenida.</p>
+    <h3>Antes de imprimir</h3>
+    <ul class="checks"><li>Rehacer y probar el QR: el actual no se lee</li><li>Verificar composición y cuidados de cada prenda</li><li>Comprobar que cabe el denim</li></ul></div>
+  <img class="plano" loading="lazy" src="img/bolsa.webp" alt="Bolsa negra con el logo de Structure Club">
+</section>
+
+<section class="slide campana" id="campana" data-titulo="Del espejo a la calle" data-bg="#0a0a0a" data-foto="img/corte.jpg" data-concepto>
+  <div class="izq medio"><h2>Del espejo a la calle</h2><p class="gr" id="momento">El corte a tijera.</p>
+    <p>Tres momentos para la campaña. Las fotos finales se harán con las muestras aprobadas.</p></div>
+  <div class="tarjetas"><button type="button" data-f="img/corte.jpg" data-t="El corte a tijera." aria-pressed="true"><img src="img/corte.jpg" alt=""><span>Corte</span></button><button type="button" data-f="img/espejo.jpg" data-t="La prueba ante el espejo."><img src="img/espejo.jpg" alt=""><span>Espejo</span></button><button type="button" data-f="img/calle.jpg" data-v="img/calle.mp4" data-t="La salida, de espaldas."><img src="img/calle.jpg" alt=""><span>Calle</span></button></div>
+</section>
+
+<section class="slide" id="cita" data-titulo="De la cita a la prenda" data-bg="#1b1c1b" data-foto="img/suite.jpg" data-concepto>
+  <div class="izq medio"><h2>De la cita a la prenda</h2>
+    <ol class="pasos"><li data-p="1"><b>QR en el espejo</b>Abre el catálogo y guarda el código del barbero.</li><li data-p="2"><b>Modelo y talla</b>El sistema valida precio y existencias.</li><li data-p="3"><b>Stripe Checkout</b>El dinero llega a la cuenta de Structure.</li><li data-p="4"><b>Recogida o envío</b>Se confirma el pedido y baja el inventario.</li></ol>
+    <div class="botones"><button type="button" data-hoja="h-cita">Ver condiciones</button></div></div>
+  <div class="movil"><p class="demo">Demostración: no se cobra nada</p><div id="app" aria-live="polite"></div></div>
+  <aside class="hoja" id="h-cita" aria-label="Condiciones de compra" hidden><button type="button" class="cerrar">Cerrar</button><h3 class="th">Condiciones de compra</h3><dl class="lista"><dt>Entrega</dt><dd>Recogida sin costo. Envío nacional a $8.95, o sin costo desde $120 en mercancía. Hay que validar los costos antes de activarlo.</dd><dt>Cambios</dt><dd>Por talla, en 14 días, con etiqueta, sin uso y según disponibilidad. El transporte del cambio y los defectos se definen por escrito.</dd><dt>Tarifa de Stripe</dt><dd>2.9% + $0.30 por tarjeta nacional. Checkout está incluido.</dd><dt>Venta en el local</dt><dd>El mismo catálogo, con un QR por barbero. Un pago externo se registra sin volver a cobrar.</dd><dt>Inteligencia artificial</dt><dd>Responde dudas, sugiere tallas con medidas verificadas y resume ventas. Una persona autoriza reembolsos, descuentos y compras. No recibe datos bancarios ni fichas de clientes.</dd></dl><p class="nota">La tienda todavía no existe. Esta pantalla muestra cómo funcionaría en structuremenstudio.com/club.</p></aside>
+</section>
+
+<section class="slide" id="aniversario" data-titulo="El aniversario" data-bg="#0d0d0d">
+  <h2 class="arriba">El aniversario</h2>
+  <p class="lema"><b>28 de febrero de 2027</b>Fecha propuesta para presentar la colección. Bri confirma la fecha y los aliados.</p>
+  <ol class="linea"><li><b>29 dic a 11 ene</b><h3>Preventa</h3><p>14 días completos, si el canal de cobro ya está probado.</p></li><li><b>12 ene</b><h3>Decisión</h3><p>Se revisan las reservas y se confirma lote, tallas y plazo.</p></li><li><b>Tras el despacho</b><h3>Tránsito</h3><p>36 prendas: 13 a 20 días. 60 prendas: 29 a 39 días. Falta sumar la producción.</p></li><li class="hito"><b>28 feb</b><h3>Presentación</h3><p>Si el lote se retrasa, se presenta con las muestras y lista de espera.</p></li></ol>
+  <p class="pie">Si la web se retrasa, se mueven las fechas y se mantienen los 14 días. Embajadores, gimnasios y concesionario son propuestas por aprobar.</p>
+</section>
+
+<section class="slide partida" id="gestion" data-titulo="Quién hace qué" data-bg="#0d0d0d" data-mitad="#ece7de">
+  <div class="mitad a"><h2>Quién hace qué</h2><h3>The303Creative</h3><ul><li>Diseño, producción, fotografía y video</li><li>Tienda, soporte y pedidos web</li><li>Publicidad, devoluciones y reposición</li><li>Inventario web y registros</li></ul><div class="botones"><button type="button" data-hoja="h-gestion">Ver responsabilidades</button></div></div>
+  <div class="mitad b"><p class="ocho"><b>8%</b>de gestión sobre las ventas netas de ropa del primer lote. Es una propuesta.</p><h3>Structure decide y conserva</h3><ul><li>La cuenta de Stripe y el dinero</li><li>Compras, descuentos y reembolsos</li><li>Ventas físicas y entregas locales</li><li>El inventario que sobre</li></ul></div>
+  <aside class="hoja" id="h-gestion" aria-label="Responsabilidades y cobertura" hidden><button type="button" class="cerrar">Cerrar</button><h3 class="th">Responsabilidades y cobertura</h3><dl class="lista"><dt>Qué cubre la gestión</dt><dd>Desarrollo, soporte, alojamiento, automatizaciones e IA del piloto. Proponemos que la agencia asuma hasta $78 de gasto técnico adicional, desde la preventa hasta el día 60. Es un límite negociable, todavía sin firmar.</dd><dt>Si se alcanza el límite</dt><dd>Lo opcional pasa a gestión manual. El cobro y la atención se mantienen. Cualquier ampliación necesita presupuesto y permiso.</dd><dt>Qué asume Structure</dt><dd>Stripe, fletes, reembolsos, disputas y los servicios adicionales que apruebe.</dd><dt>Control del lote</dt><dd>Cada equipo revisa la mitad al llegar. Los dos inventarios se concilian cada semana.</dd><dt>Licencia y salida</dt><dd>Se documentan la licencia exclusiva de los diseños, su vigencia y las reimpresiones. Al terminar, Structure puede vender su stock. También se pacta el futuro de /club, la entrega de accesos y registros, el soporte a pedidos abiertos y la retirada de permisos.</dd></dl></aside>
+</section>
+
+<section class="slide oscuro" id="capital" data-titulo="Capital de cada lote" data-bg="#ece7de">
+  <div class="izq medio ancho"><h2>¿Cuánto capital requiere cada lote?</h2>
+    <table class="datos "><thead><tr><th></th><th>36</th><th>60</th></tr></thead><tbody><tr><td>Mercancía</td><td>$1,284.00</td><td>$2,154.00</td></tr><tr><td>Flete hasta Miami</td><td>$104.48</td><td>$73.64</td></tr><tr><td>Bolsas, etiquetas e impresos</td><td>$94.00</td><td>$94.00</td></tr><tr class="total"><td>Desembolso del lote</td><td>$1,482.48</td><td>$2,321.64</td></tr><tr><td>Fondo para imprevistos</td><td>$300.00</td><td>$300.00</td></tr><tr class="total"><td>Capital disponible</td><td>$1,782.48</td><td>$2,621.64</td></tr></tbody></table>
+    <p>Recomendamos empezar con 36 y subir a 60 solo con 40 reservas viables.</p>
+    <div class="botones"><button type="button" data-hoja="h-capital">Ver cálculo</button></div></div>
+  <div id="rotulos" aria-hidden="true"></div>
+  <aside class="hoja" id="h-capital" aria-label="Si se vende todo el lote" hidden><button type="button" class="cerrar">Cerrar</button><h3 class="th">Si se vende todo el lote</h3><table class="datos "><thead><tr><th></th><th>36</th><th>60</th></tr></thead><tbody><tr><td>Facturación al vender todo</td><td>$2,361.00</td><td>$3,954.00</td></tr><tr><td>Procesamiento de pagos</td><td>−$79.27</td><td>−$132.67</td></tr><tr><td>Gestión al 8%</td><td>−$188.88</td><td>−$316.32</td></tr><tr><td>Comisión a barberos, mitad de unidades</td><td>−$90.00</td><td>−$150.00</td></tr><tr><td>Desembolso del lote</td><td>−$1,482.48</td><td>−$2,321.64</td></tr><tr class="total"><td>Caja al agotar el lote</td><td>+$520.37</td><td>+$1,033.37</td></tr><tr><td>Retorno sobre el desembolso</td><td>35.1%</td><td>44.5%</td></tr><tr><td>Recuperación media</td><td>27 ventas</td><td>42 ventas</td></tr><tr><td>Objetivo prudente</td><td>30 ventas</td><td>47 ventas</td></tr></tbody></table><p class="nota">Ventas a precio de lista, antes de impuestos, devoluciones y otros gastos. Se usan las muestras para promoción y el mobiliario que ya existe. Falta confirmar el precio entregado en Miami, con posibles cargos de importación. El retorno es del lote completo y no se anualiza. Algunas sumas pueden diferir un centavo por redondeo.</p></aside>
+</section>
+
+<section class="slide oscuro" id="retorno" data-titulo="Cuándo vuelve el dinero" data-bg="#d8d2c6">
+  <div class="izq medio"><h2>¿Cuándo vuelve el dinero?</h2>
+    <div class="fila"><div class="grupo" id="lotes" role="group" aria-label="Lote"><button type="button" data-l="36">36 prendas</button><button type="button" data-l="60">60 prendas</button></div><div class="grupo" id="modos" role="group" aria-label="Modo"><button type="button" data-o="media">Promedio</button><button type="button" data-o="modelo">Por modelo</button></div></div>
+    <div class="ctl" id="cMedia"><label for="ventas">Entregadas <output id="nventas">24</output></label><input type="range" id="ventas" min="0" max="36" value="24" step="1"></div>
+    <div class="ctl modelos" id="cModelo" hidden><div class="paso" data-i="0"><span>Boxy<small>$59</small></span><button type="button" data-d="-1" aria-label="Quitar Boxy">−</button><output>0</output><button type="button" data-d="1" aria-label="Añadir Boxy">+</button></div><div class="paso" data-i="1"><span>Striped<small>$62</small></span><button type="button" data-d="-1" aria-label="Quitar Striped">−</button><output>0</output><button type="button" data-d="1" aria-label="Añadir Striped">+</button></div><div class="paso" data-i="2"><span>Henley<small>$65</small></span><button type="button" data-d="-1" aria-label="Quitar Henley">−</button><output>0</output><button type="button" data-d="1" aria-label="Añadir Henley">+</button></div><div class="paso" data-i="3"><span>Denim<small>$89</small></span><button type="button" data-d="-1" aria-label="Quitar Denim">−</button><output>0</output><button type="button" data-d="1" aria-label="Añadir Denim">+</button></div></div>
+    <div class="ctl dos"><div><label for="atr">Con comisión <output id="natr">12</output></label><input type="range" id="atr" min="0" max="24" value="12" step="0.5"></div><div><label for="res">Reservadas sin entregar <output id="nres">0</output></label><input type="range" id="res" min="0" max="12" value="0" step="1"></div></div>
+    <div class="saldos"><p><b id="saldo">−$147.25</b><span>saldo de caja</span></p><p><b id="vuelto">90.1%</b><span>del desembolso recuperado</span></p></div>
+    <p id="faltan" aria-live="polite"></p>
+    <div class="botones"><button type="button" data-hoja="h-esc">Ver escenarios</button><button type="button" id="extra" aria-pressed="false">$100 de gastos extra</button></div></div>
+  <p class="leyenda" id="leyenda"></p>
+  <aside class="hoja" id="h-esc" aria-label="Ocho escenarios por lote" hidden><button type="button" class="cerrar">Cerrar</button><h3 class="th">Ocho escenarios por lote</h3><table class="datos esc"><thead><tr><th></th><th>36</th><th>60</th></tr></thead><tbody><tr><td>Reservas mínimas ya entregadas</td><td><button type="button" data-e="36,24,media,.5">24 uds.<b>−$147.25</b></button></td><td><button type="button" data-e="60,40,media,.5">40 uds.<b>−$84.96</b></button></td></tr><tr><td>Una venta antes de recuperar</td><td><button type="button" data-e="36,26,media,.5">26 uds.<b>−$35.98</b></button></td><td><button type="button" data-e="60,41,media,.5">41 uds.<b>−$29.05</b></button></td></tr><tr><td>Recuperación estimada</td><td><button type="button" data-e="36,27,media,.5">27 uds.<b>+$19.66</b></button></td><td><button type="button" data-e="60,42,media,.5">42 uds.<b>+$26.87</b></button></td></tr><tr><td>Mismas ventas, las más baratas primero</td><td><button type="button" data-e="36,27,modelo,.5">27 uds.<b>−$82.58</b></button></td><td><button type="button" data-e="60,42,modelo,.5">42 uds.<b>−$151.15</b></button></td></tr><tr><td>Más baratas primero, 50% con comisión</td><td><button type="button" data-e="36,29,modelo,.5">29 uds.<b>+$27.65</b></button></td><td><button type="button" data-e="60,45,modelo,.5">45 uds.<b>+$14.19</b></button></td></tr><tr><td>Más baratas primero, 100% con comisión</td><td><button type="button" data-e="36,30,modelo,1">30 uds.<b>+$7.76</b></button></td><td><button type="button" data-e="60,47,modelo,1">47 uds.<b>+$6.92</b></button></td></tr><tr><td>Lote completo, 50% con comisión</td><td><button type="button" data-e="36,36,media,.5">36 uds.<b>+$520.37</b></button></td><td><button type="button" data-e="60,60,media,.5">60 uds.<b>+$1,033.37</b></button></td></tr><tr><td>Lote completo y $100 en gastos extra</td><td><button type="button" data-e="36,36,media,.5,100">36 uds.<b>+$420.37</b></button></td><td><button type="button" data-e="60,60,media,.5,100">60 uds.<b>+$933.37</b></button></td></tr></tbody></table><p class="nota">Pulsa un saldo para cargarlo en el simulador. A dos ventas extra por semana, la meta prudente llegaría unas 3 o 4 semanas después de entregar las reservas. Es una simulación, no una previsión.</p></aside>
+</section>
+
+<section class="slide" id="local" data-titulo="Barbería y tienda" data-bg="#1b1c1b" data-foto="img/local.jpg" data-capa="baja local" data-concepto>
+  <div class="abajo"><h2>Barbería y tienda bajo un mismo techo</h2><p class="gr">A los 90 días evaluamos la expansión con los datos del piloto.</p></div>
+</section>
+
+<section class="slide" id="acuerdos" data-titulo="Acuerdos" data-bg="#a81e22">
+  <div class="izq medio"><h2>Cuatro acuerdos para empezar</h2><p>¿Abrimos una preventa de 14 días y decidimos el tamaño del pedido según lo que nuestros clientes hayan reservado y pagado?</p>
+    <div class="acuerdos"><div class="ac"><input type="checkbox" id="a1" aria-label="Acordado: Pedido condicionado"><button type="button" data-a="1">Pedido condicionado</button></div><div class="ac"><input type="checkbox" id="a2" aria-label="Acordado: Acuerdo de operación"><button type="button" data-a="2">Acuerdo de operación</button></div><div class="ac"><input type="checkbox" id="a3" aria-label="Acordado: Equipo y promoción"><button type="button" data-a="3">Equipo y promoción</button></div><div class="ac"><input type="checkbox" id="a4" aria-label="Acordado: Lanzamiento"><button type="button" data-a="4">Lanzamiento</button></div></div>
+    <p class="nota" id="estado" aria-live="polite"></p>
+    <div class="fila"><label class="campo" for="fecha">Fecha<input type="date" id="fecha"></label><button type="button" id="exportar">Exportar borrador</button></div></div>
+  <div class="panel"><div class="det" id="d1"><h3 class="th">Pedido condicionado</h3><p class="lim"><span>Límite</span>Hasta $1,782.48 para 36 prendas, o $2,621.64 para 60. Incluye $300 de reserva.</p><ul><li>Preventa de 14 días a precio completo y reembolsable, después de probar el sistema.</li><li>Con 24 reservas viables, 36 prendas. Con 40, 60 prendas.</li><li>Precio, tallas y plazo se confirman antes de encargar. Si se cancela, se reembolsa.</li></ul><div class="reservas"><label for="rsv">Reservas pagadas al día 14 <output id="nrsv">24</output></label><input type="range" id="rsv" min="0" max="70" value="24"><p id="resv" aria-live="polite"></p></div><label class="campo" for="r1">Responsable<input type="text" id="r1" autocomplete="off" maxlength="60"></label></div><div class="det" id="d2"><h3 class="th">Acuerdo de operación</h3><p class="lim"><span>Límite</span>8% de las ventas netas de ropa del primer lote.</p><ul><li>Sobre ventas entregadas, tras descuentos y devoluciones, sin impuestos ni envío.</li><li>Se revisa el día 60 desde el lanzamiento.</li><li>Si se sostienen $2,500 al mes, se evalúan $200 mensuales en lugar del 8%. Nunca los dos.</li></ul><label class="campo" for="r2">Responsable<input type="text" id="r2" autocomplete="off" maxlength="60"></label></div><div class="det" id="d3"><h3 class="th">Equipo y promoción</h3><p class="lim"><span>Límite</span>$5 por unidad atribuida a un barbero, tras el plazo de cambios.</p><ul><li>El equipo se viste y se fotografía con las muestras disponibles.</li><li>Cada obsequio nuevo obliga a recalcular el lote.</li><li>Una sola atribución por unidad, que se anula si hay devolución.</li></ul><label class="campo" for="r3">Responsable<input type="text" id="r3" autocomplete="off" maxlength="60"></label></div><div class="det" id="d4"><h3 class="th">Lanzamiento</h3><p class="lim"><span>Límite</span>$0 en publicidad hasta recuperar el desembolso. Después, hasta $100 si Bri lo autoriza.</p><ul><li>La prueba se detiene a los $30 sin compras atribuibles.</li><li>Hace falta permiso para contactar embajadores, gimnasios y concesionario.</li><li>El aniversario se presupuesta aparte.</li></ul><label class="campo" for="r4">Responsable<input type="text" id="r4" autocomplete="off" maxlength="60"></label></div></div>
+</section>
+
+<section class="slide" id="cierre" data-titulo="Structure Club" data-bg="#0a0a0a" data-video="img/calle.mp4" data-foto="img/calle.jpg" data-concepto>
+  <div class="izq medio"><img class="firma" src="img/logo.webp" alt="Structure Club" width="1000" height="356"><h2 lang="en">Born in Brickell. Worn beyond it.</h2><p class="gr">La próxima etapa de Structure comienza aquí.</p></div>
+</section>
+
+</main>
+
+<nav id="barra" aria-label="Diapositivas">
+  <button type="button" id="ant" aria-label="Anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button type="button" id="indice" aria-expanded="false" aria-controls="menu"><span id="num">1 / 22</span></button>
+  <button type="button" id="sig" aria-label="Siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  <span id="concepto">Imagen conceptual</span>
+</nav>
+<div id="menu" hidden></div>
+<div id="carga" role="progressbar" aria-label="Cargando prendas"><i></i></div>
+
+<script src="lib/three.js"></script>
+<script src="presentacion.js"></script>
+</body>
+</html>

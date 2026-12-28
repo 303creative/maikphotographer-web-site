@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /p/
 
 # Crawlers de IA — permitidos para visibilidad en ChatGPT, Gemini, Claude, Perplexity
 User-agent: GPTBot
